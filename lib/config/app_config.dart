@@ -18,10 +18,10 @@ class AppConfig
 		isProduction: true,
 	);
 
-	// Тестовая конфигурация (Node.js)
-	static const AppConfig development = AppConfig(
-		name: 'Node.js (Local)',
-		apiUrl: 'http://192.168.0.179:3000/api',
+	// Тестовая конфигурация (C# API-server)
+	static const AppConfig developmentAPI = AppConfig(
+		name: 'API-develop',
+		apiUrl: 'http://192.168.0.179:3031/api',
 		isProduction: false,
 	);
 
@@ -33,5 +33,5 @@ class AppConfig
 	);
 
 	// Список всех доступных конфигураций
-	static const List<AppConfig> all = [productionAPI];
+	static const List<AppConfig> all = [productionAPI, developmentAPI];
 }
